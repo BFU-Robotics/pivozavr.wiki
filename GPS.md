@@ -1,1 +1,5 @@
-1. Клонировать [репозиторий](https://github.com/ros-navigation/navigation2_tutorials) с примерами для Nav2 
+1. Клонировать [репозиторий](https://github.com/ros-navigation/navigation2_tutorials) с примерами для Nav2  
+2. Установить доп. пакеты:
+```
+sudo apt install ros-humble-nav2-common
+```

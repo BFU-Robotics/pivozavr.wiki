@@ -2,4 +2,5 @@
 2. Установить доп. пакеты:
 ```
 sudo apt install ros-humble-nav2-common
+sudo apt install ros-humble-nav2-core
 ```

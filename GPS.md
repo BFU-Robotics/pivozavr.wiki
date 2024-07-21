@@ -1,1 +1,1 @@
-1. Клонировать [репозиторий](https://github.com/ros-navigation/navigation2_tutorials)с примерами для Nav2 
+1. Клонировать [репозиторий](https://github.com/ros-navigation/navigation2_tutorials) с примерами для Nav2 

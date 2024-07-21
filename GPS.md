@@ -5,3 +5,4 @@ sudo apt install ros-humble-nav2-common
 sudo apt install ros-humble-nav2-core
 sudo apt install ros-humble-nav2-behaviors
 ```
+3. Пакет `nav2_pure_pursuit_controller` может не компилится, поэтому его следует убрать из `src`.

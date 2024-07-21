@@ -3,4 +3,5 @@
 ```
 sudo apt install ros-humble-nav2-common
 sudo apt install ros-humble-nav2-core
+sudo apt install ros-humble-nav2-behaviors
 ```

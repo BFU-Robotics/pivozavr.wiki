@@ -22,3 +22,8 @@ ax, ay, az
 Понадобится конфигурация робота, загрузить ее командой `ros2 launch pivozavr_description description.launch.py`.  
 6. Запуск узла Ublox `ros2 launch ublox_gps ublox_gps_node_zedf9p-launch.py` (см. [репозиторий](https://github.com/gokulp01/ros2-ublox-zedf9p)).  
 Для настройки Ublox нужен Ublox-center, его можно установить через wine. [Инструкция](https://www.ardusimple.com/how-to-use-ardusimple-kit-and-u-center-in-ubuntu/)
+
+```
+sudo apt install rtklib
+str2str -in ntrip://spb5877:xp6tedtp@5.35.12.7:2102/KLNG -out serial://ttyUSB0:9600:8:n:1
+```
